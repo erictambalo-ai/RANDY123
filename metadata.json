@@ -1,0 +1,8 @@
+{
+  "name": "Remix: CEO Supply Monitoring",
+  "description": "A high-fidelity dashboard for tracking supply inventory, setting critical alerts, managing restocks, routing materials, logging issuances, and generating Excel reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
